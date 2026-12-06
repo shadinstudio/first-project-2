@@ -64,6 +64,18 @@
       "created_at": "2026-12-06T08:20:08.412Z",
       "sender": "ios",
       "is_cancelled": false
+    },
+    {
+      "id": "b5d5f4eb-2233-4132-8697-55e07f3f9dbf",
+      "role": "agent",
+      "content": "No—there is no direct Vercel integration or `vercel` CLI available in this environment, so you can't connect me to Vercel directly here.\n\nThe way to get automatic Vercel deployments from here is through GitHub:\n1. Tap the **GitHub mark at the top of the chat** to connect a GitHub repository.\n2. In your **Vercel dashboard**, make sure your Vercel project is linked to that same GitHub repository—then any updates synced to GitHub will deploy to Vercel automatically.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-medium",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "72545391-80c6-4e78-b7f4-a1b9273be243",
+      "created_at": "2026-12-06T08:20:24.308Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
